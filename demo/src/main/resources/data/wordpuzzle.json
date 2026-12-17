@@ -1,0 +1,6 @@
+{
+    "category": "Sajaukts vārds",
+    "items": [
+        {"prompt": "scrambled word", "answer": "unscrambled word"}
+    ]
+}
