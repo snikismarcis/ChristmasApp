@@ -8,7 +8,7 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 
-import christmasapp.data.CategoryRepository;
+import christmasapp.model.Category;
 
 /**
  * JavaFX App
@@ -21,6 +21,7 @@ public class App extends Application {
     public void start(Stage stage) throws IOException {
         scene = new Scene(loadFXML("primary"), 640, 480);
         stage.setScene(scene);
+        scene.getStylesheets().add(App.class.getResource("style.css").toExternalForm());
         stage.show();
     }
 
@@ -33,14 +34,15 @@ public class App extends Application {
         return fxmlLoader.load();
     }
 
-    public static void main(String[] args) {
-        launch();
-        new CategoryRepository().loadAll().forEach(c -> {
-            System.out.printf("%s (%d items)%n", c.category(),c.items().size());
-            c.items().forEach(i ->
-                System.out.printf("  - %s%s%n", i.prompt(),
-                        i.answer() == null ? "" : " -> " + i.answer()));
-        });
+    static void showCategory(Category category) throws IOException {
+        FXMLLoader loader = new FXMLLoader(App.class.getResource("secondary.fxml"));
+        Parent root = loader.load();
+        SecondaryController controller = loader.getController();
+        controller.setCategory(category);
+        scene.setRoot(root);
     }
 
+    public static void main(String[] args) {
+        launch();
+    }
 }

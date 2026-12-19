@@ -1,5 +1,8 @@
 package christmasapp;
 
+import java.io.IOException;
+import java.io.UncheckedIOException;
+
 import christmasapp.data.CategoryRepository;
 import christmasapp.model.Category;
 import javafx.fxml.FXML;
@@ -22,6 +25,10 @@ public class PrimaryController {
     }
 
     private void openCategory(Category category) {
-        System.out.println("CLICK CLICK -> " + category.category());
+        try {
+            App.showCategory(category);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
     }
 }

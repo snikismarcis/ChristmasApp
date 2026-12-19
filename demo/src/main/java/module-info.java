@@ -6,4 +6,5 @@ module christmasapp {
     opens christmasapp to javafx.fxml;
     opens christmasapp.model to com.fasterxml.jackson.databind;
     exports christmasapp;
+    exports christmasapp.model;
 }
