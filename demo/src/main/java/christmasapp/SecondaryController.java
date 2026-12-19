@@ -1,9 +1,6 @@
 package christmasapp;
 
 import java.io.IOException;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
 
 import christmasapp.model.Item;
 import javafx.fxml.FXML;
@@ -19,22 +16,26 @@ public class SecondaryController {
     @FXML private Label answerLabel;
     @FXML private Button revealButton;
 
-    private List<Item> items;
-    private int index = 0;
-
     public void setCategory(Category category) {
-        items = new ArrayList<>(category.items());
-        Collections.shuffle(items);
-        index = 0;
-        showItem();
+        Item item = App.drawItem(category);
+        if (item == null) {
+            showFinished();
+        } else {
+            showItem(item);
+        }
     }
 
-    private void showItem() {
-        Item item = items.get(index);
+    private void showItem(Item item) {
         promptLabel.setText(item.prompt());
         answerLabel.setText(item.answer() == null ? "" : item.answer());
         answerLabel.setVisible(false);
         revealButton.setVisible(item.answer() != null);
+    }
+
+    private void showFinished() {
+        promptLabel.setText("Šajā kategorijā vairāk nekā nav.");
+        answerLabel.setVisible(false);
+        revealButton.setVisible(false);
     }
 
     @FXML

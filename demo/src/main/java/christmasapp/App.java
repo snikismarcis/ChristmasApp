@@ -7,8 +7,16 @@ import javafx.scene.Scene;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.util.ArrayDeque;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Deque;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 
 import christmasapp.model.Category;
+import christmasapp.model.Item;
 
 /**
  * JavaFX App
@@ -16,6 +24,16 @@ import christmasapp.model.Category;
 public class App extends Application {
 
     private static Scene scene;
+    private static final Map<String, Deque<Item>> decks = new HashMap<>();
+
+    static Item drawItem(Category category) {
+        Deque<Item> deck = decks.computeIfAbsent(category.category(), c -> {
+            List<Item> shuffled = new ArrayList<>(category.items());
+            Collections.shuffle(shuffled);
+            return new ArrayDeque<>(shuffled);
+        });
+        return deck.poll();
+    }
 
     @Override
     public void start(Stage stage) throws IOException {
