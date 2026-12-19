@@ -12,7 +12,7 @@ import java.util.List;
 public class CategoryRepository {
 
     private static final List<String> IDS =
-            List.of("wordpuzzle", "charade", "quiz", "challenge", "blinddraw");
+            List.of("wordpuzzle", "charade", "quiz", "challenge", "blinddraw", "riddle");
 
     private final ObjectMapper mapper = new ObjectMapper()
             .configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
