@@ -1,5 +1,6 @@
 {
-    "category": "Zīmēt neskatoties",
+    "category": "Intuitīvā zīmēšana",
+    "description": "Zīmē ar aizsietām acīm!",
     "items": [
         {"prompt": "Sniegavīrs ar cepuri un šalli"},
         {"prompt": "Pingvīns ar šalli"},

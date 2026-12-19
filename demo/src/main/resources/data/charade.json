@@ -1,5 +1,6 @@
 {
     "category": "Mēmais Šovs",
+    "description": "Attēlo vārdu izmantojot mēmo improvizācijas teātri!",
     "items": [
         {"prompt": "Nerādi citiem savu vārdu!", "answer": "Braukt ar ragaviņām"},
         {"prompt": "Nerādi citiem savu vārdu!", "answer": "Sniegs"},

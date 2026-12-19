@@ -1,5 +1,6 @@
 {
     "category": "Viktorīna",
+    "description": "Atbildi uz kādu jautājumu par Ziemassvētkiem!",
     "items": [
         {"prompt": "Ko tradicionālajā bluķa vilkšanas rituālā dara ar bluķi pēc vilkšanas?", "answer": "To sadedzina. Viena no rituāla interpretācijām ir tāda, ka līdz ar bluķi sadeg aizvadītā gada nelaimes."},
         {"prompt": "Kā sauc maskās tērptos ļaudis, kuri ziemas svētku laikā dodas no mājas uz māju?", "answer": "Ķekatnieki. Atkarībā no novada sastopami arī citi nosaukumi, piemēram, budēļi."},

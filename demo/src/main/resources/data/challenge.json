@@ -1,5 +1,6 @@
 {
     "category": "Izaicinājums",
+    "description": "Izpildi kādu nejauši izvēlētu izaicinājumu!",
     "items": [
         {"prompt": "Karātavas! Vārdu izvēlās publika."},
         {"prompt": "Pastāsti par kādu no standarta Ziemassvētku dāvanām tā, itkā tā būtu labākā Ziemassvētku dāvana pasaulē (piemēram zeķes)."},

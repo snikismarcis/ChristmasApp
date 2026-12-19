@@ -1,5 +1,6 @@
 {
     "category": "Mīkla",
+    "description": "Atmini mīklu!",
     "items": [
         {"prompt": "Kas iet pa sniegu, bet pēdas neatstāj?", "answer": "Ēna."},
         {"prompt": "Kā sauc sniegavīru jūlijā?", "answer": "Peļķe."},

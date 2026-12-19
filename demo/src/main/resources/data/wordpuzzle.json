@@ -1,5 +1,6 @@
 {
     "category": "Sajaukts vārds",
+    "description": "Salavecim maisā sakratijās vārda burti, palīzi atrast, ko bērni bija prasījuši Ziemassvētkos!",
     "items": [
         {"prompt": "scrambled word", "answer": "unscrambled word"}
     ]
