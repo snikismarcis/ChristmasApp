@@ -1,3 +1,101 @@
-.root{
-    -fx-background-color: #FDF7EB;
+.root { -fx-font-family: "Nunito"; }
+.app-shell { -fx-background-color: #fdf6e8; }
+
+.window-stripe {
+    -fx-min-height: 8;
+    -fx-pref-height: 8;
+    -fx-max-height: 8;
+    -fx-background-color: #a8283c;
 }
+.hero-green, .hero-red, .section-title, .card-title { -fx-font-family: "Fraunces 72pt"; }
+
+.menu-scroll, .menu-scroll > .viewport { -fx-background-color: #fdf6e8; }
+.menu-scroll { -fx-padding: 0; -fx-background-insets: 0; }
+.menu-screen { -fx-background-color: #fdf6e8; }
+.menu-content { -fx-padding: 40 30; }
+
+.hero-green { -fx-font-size: 90px; -fx-text-fill: #22573f; }
+.hero-red   { -fx-font-size: 90px; -fx-text-fill: #a8283c; }
+.subtitle   { -fx-font-size: 18px; -fx-text-fill: #4a4a4a; -fx-line-spacing: 6; }
+.section-title { -fx-font-size: 32px; -fx-text-fill: #22573f; -fx-font-weight: bold; }
+.spark { -fx-font-size: 16px; -fx-text-fill: #a8283c; }
+
+.separator:horizontal .line {
+    -fx-background-color: transparent;
+    -fx-border-color: #e3d9bf transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+    -fx-border-insets: 0;
+}
+
+.card {
+    -fx-background-radius: 24;
+    -fx-border-radius: 24;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(120,90,60,0.18), 6, 0, 0, 4);
+}
+.card-title { -fx-font-size: 32px; }
+.card-desc  { -fx-font-size: 15px; -fx-text-fill: #4a4a4a; -fx-line-spacing: 3; }
+
+.play-btn { -fx-padding: 14 18; -fx-background-radius: 12; -fx-cursor: hand; }
+.play-btn:hover { -fx-opacity: 0.9; }
+.play-text, .play-arrow { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: white; }
+
+.card-pink   .play-btn { -fx-background-color: #a8283c; }
+.card-green  .play-btn { -fx-background-color: #22573f; }
+.card-yellow .play-btn { -fx-background-color: #efc361; }
+.card-yellow .play-text, .card-yellow .play-arrow { -fx-text-fill: #3b2a10; }
+
+.card-pink   { -fx-background-color: #fbdcdf; -fx-border-color: #e9b4ba; }
+.card-pink .card-title { -fx-text-fill: #8c1f33; }
+
+.card-green  { -fx-background-color: #dfeadd; -fx-border-color: #b5ceb5; }
+.card-green .card-title { -fx-text-fill: #22573f; }
+
+.card-yellow { -fx-background-color: #f9e8c0; -fx-border-color: #e6cf93; }
+.card-yellow .card-title { -fx-text-fill: #7a4a14; }
+
+.play-screen { -fx-padding: 56 40 72 40; }
+.play-heading .section-title { -fx-font-size: 48px; }
+.play-heading .subtitle { -fx-text-alignment: center; }
+
+.prompt-card, .answer-card {
+    -fx-background-radius: 24;
+    -fx-border-radius: 24;
+    -fx-border-width: 1;
+    -fx-padding: 32 36;
+    -fx-max-width: 760;
+    -fx-effect: dropshadow(gaussian, rgba(120,90,60,0.18), 6, 0, 0, 4);
+}
+.prompt-card { -fx-background-color: #fffdf8; -fx-border-color: #e3d9bf; }
+.answer-card { -fx-background-color: #dfeadd; -fx-border-color: #b5ceb5; }
+
+.kicker { -fx-font-size: 13px; -fx-font-weight: bold; }
+.prompt-card .kicker { -fx-text-fill: #a8283c; }
+.answer-card .kicker { -fx-text-fill: #22573f; }
+.prompt-text {
+    -fx-font-family: "Fraunces 72pt";
+    -fx-font-size: 30px;
+    -fx-text-fill: #22573f;
+}
+.answer-text { -fx-font-size: 18px; -fx-text-fill: #234936; -fx-line-spacing: 4; }
+
+.action-btn, .ghost-btn {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 14 28;
+    -fx-cursor: hand;
+    -fx-background-insets: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+.action-btn { -fx-background-color: #a8283c; -fx-text-fill: white; -fx-border-color: transparent; }
+.action-btn:hover { -fx-background-color: #8f2032; }
+.ghost-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: #22573f;
+    -fx-border-width: 1.5;
+    -fx-text-fill: #22573f;
+}
+.ghost-btn:hover { -fx-background-color: rgba(34, 87, 63, 0.08); }

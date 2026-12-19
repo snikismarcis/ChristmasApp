@@ -1,9 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
 
-<VBox fx:id="categoryBox" alignment="CENTER" spacing="15"
-      xmlns="http://javafx.com/javafx/21"
-      xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="christmasapp.PrimaryController">
-</VBox>
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="menu-scroll"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="christmasapp.PrimaryController">
+    <StackPane styleClass="menu-screen">
+        <VBox alignment="TOP_CENTER" spacing="40" maxWidth="1096"
+              styleClass="menu-content" StackPane.alignment="TOP_CENTER">
+
+            <HBox alignment="CENTER_LEFT" prefWidth="1096" maxWidth="1096">
+            <VBox alignment="TOP_LEFT" spacing="10">
+                  <VBox alignment="TOP_LEFT" spacing="0">
+                        <Label text="Spēlē spēli," styleClass="hero-green"
+                              minHeight="115" prefHeight="115" maxHeight="115"/>
+                        <Label text="saņem dāvanu!" styleClass="hero-red"
+                              minHeight="115" prefHeight="115" maxHeight="115"/>
+                  </VBox>
+                  <Label text="Izvēlies kādu izaicinājumu un centies to izpildīt..."
+                        styleClass="subtitle" wrapText="true" maxWidth="460"/>
+            </VBox>
+            <Region HBox.hgrow="ALWAYS"/>
+            <ImageView fitWidth="300" preserveRatio="true" smooth="true">
+                  <Image url="@present.png"/>
+            </ImageView>
+            </HBox>
+
+            <VBox alignment="TOP_CENTER" prefWidth="1096" maxWidth="1096" spacing="20">
+                <HBox alignment="CENTER" spacing="14">
+                    <Separator HBox.hgrow="ALWAYS"/>
+                    <Label text="✧" styleClass="spark"/>
+                    <Label text="Izvēlies izaicinājumu" styleClass="section-title"/>
+                    <Label text="✧" styleClass="spark"/>
+                    <Separator HBox.hgrow="ALWAYS"/>
+                </HBox>
+                <GridPane fx:id="grid" hgap="20" vgap="20" alignment="TOP_CENTER"/>
+            </VBox>
+        </VBox>
+    </StackPane>
+</ScrollPane>
