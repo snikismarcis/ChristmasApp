@@ -1,12 +1,27 @@
 package christmasapp;
 
-import java.io.IOException;
+import christmasapp.data.CategoryRepository;
+import christmasapp.model.Category;
 import javafx.fxml.FXML;
+import javafx.scene.control.Button;
+import javafx.scene.layout.VBox;
 
 public class PrimaryController {
 
     @FXML
-    private void switchToSecondary() throws IOException {
-        App.setRoot("secondary");
+    private VBox categoryBox;
+
+    @FXML
+    public void initialize() {
+        for (Category category : new CategoryRepository().loadAll()) {
+            Button button = new Button(category.category());
+            button.setMaxWidth(Double.MAX_VALUE);
+            button.setOnAction(action -> openCategory(category));
+            categoryBox.getChildren().add(button);
+        }
+    }
+
+    private void openCategory(Category category) {
+        System.out.println("CLICK CLICK -> " + category.category());
     }
 }
