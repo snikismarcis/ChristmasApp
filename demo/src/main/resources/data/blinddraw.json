@@ -1,6 +1,14 @@
 {
     "category": "Zīmēt neskatoties",
     "items": [
-        {"prompt": "what is the question?"}
+        {"prompt": "Sniegavīrs ar cepuri un šalli"},
+        {"prompt": "Pingvīns ar šalli"},
+        {"prompt": "Salavecis"},
+        {"prompt": "Ziemeļbriedis"},
+        {"prompt": "Piparkūkas vīrs"},
+        {"prompt": "Pilsēta ziemā"},
+        {"prompt": "Mašīna ar eglīti"},
+        {"prompt": "Lācis ar šalli"},
+        {"prompt": "Putns ar cepuri"}
     ]
 }

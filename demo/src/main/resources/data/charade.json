@@ -1,6 +1,13 @@
 {
     "category": "Mēmais Šovs",
     "items": [
-        {"prompt": "what is the question?"}
+        {"prompt": "Nerādi citiem savu vārdu!", "answer": "Braukt ar ragaviņām"},
+        {"prompt": "Nerādi citiem savu vārdu!", "answer": "Sniegs"},
+        {"prompt": "Nerādi citiem savu vārdu!", "answer": "Ledus"},
+        {"prompt": "Nerādi citiem savu vārdu!", "answer": "Šalle"},
+        {"prompt": "Nerādi citiem savu vārdu!", "answer": "Uguns"},
+        {"prompt": "Nerādi citiem savu vārdu!", "answer": "Laiva"},
+        {"prompt": "Nerādi citiem savu vārdu!", "answer": "Vista"},
+        {"prompt": "Nerādi citiem savu vārdu!", "answer": "Ledusskapis"}
     ]
 }

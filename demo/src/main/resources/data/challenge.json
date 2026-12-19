@@ -1,6 +1,10 @@
 {
-    "category": "Fizisks Izaicinājums",
+    "category": "Izaicinājums",
     "items": [
-        {"prompt": "what is the question?"}
+        {"prompt": "Karātavas! Vārdu izvēlās publika."},
+        {"prompt": "Pastāsti par kādu no standarta Ziemassvētku dāvanām tā, itkā tā būtu labākā Ziemassvētku dāvana pasaulē (piemēram zeķes)."},
+        {"prompt": "Izskaidro kādu Ziemassvētku filmu/animācijas filmu, neizmantojot tās nosaukumu. Publikai ir jāuzmin."},
+        {"prompt": "Izdomā trīs neticamus iemeslus, kāpēc santa šogad aizmirsa dāvanas"},
+        {"prompt": "Īkšķu cīņa ar kādu no publikas (brīva izvēle)"}
     ]
 }

@@ -1,6 +1,20 @@
 {
     "category": "Viktorīna",
     "items": [
-        {"prompt": "what is the question?", "answer": "this is the answer."}
+        {"prompt": "Ko tradicionālajā bluķa vilkšanas rituālā dara ar bluķi pēc vilkšanas?", "answer": "To sadedzina. Viena no rituāla interpretācijām ir tāda, ka līdz ar bluķi sadeg aizvadītā gada nelaimes."},
+        {"prompt": "Kā sauc maskās tērptos ļaudis, kuri ziemas svētku laikā dodas no mājas uz māju?", "answer": "Ķekatnieki. Atkarībā no novada sastopami arī citi nosaukumi, piemēram, budēļi."},
+        {"prompt": "Kā sauc salmu vai niedru rotājumu, kuru iekar pie griestiem un kuram ir ģeometriska forma?", "answer": "Puzuris. Tas ir viens no tradicionālajiem rotājumiem, ko darināja no dabas materiāliem."},
+        {"prompt": "Kā sauc dienu 6. janvārī, ar kuru tradicionāli noslēdz Ziemassvētku laiku?", "answer": "Atbilde: Zvaigznes diena (Triju ķēniņu diena)."},
+        {"prompt": "Kam, pēc viena sena ticējuma, svētku galdā pa nakti atstāja ēdienu?", "answer": "Veļiem jeb mirušo senču dvēselēm. Šādas mielošanas paražas saistītas ar senču pieminēšanu."},
+        {"prompt": "Kas pēc sena ticējuma varētu notikt, ja pēc Ziemassvētkiem turpina minēt mīklas un stāstīt pasakas?", "answer": "Mēle izaugs garāka. Ticēja, ka tā stiepsies garumā reizē ar dienām."},
+        {"prompt": "Kuru garšvielu iegūst no koka mizas un izmanto piparkūku cepšanā?", "answer": "Kanēli."},
+        {"prompt": "Cik sveču parasti liek mūsdienu Adventes vainagā?", "answer": "Četras - pa vienai katrai Adventes svētdienai."},
+        {"prompt": "Kā sauc augu, zem kura angliski runājošajās zemēs svētku laikā mēdz skūpstīties?", "answer": "Āmulis (mistletoe). Tas aug uz citiem kokiem, nevis kā parasts krūms zemē."},
+        {"prompt": "Kādu maizi tradicionāli izmanto latviešu saldēdienā biguzī?", "answer": "Rudzu maizi. Vienā no tradicionālajām versijām to papildina medus, dzērvenes un putukrējums."},
+        {"prompt": "Ar ko pirms elektrisko eglīšu virteņu ieviešanas mēdza izgaismot svētku egli?", "answer": "Ar svecēm. Īstas sveces eglītē radīja arī ugunsgrēka risku."},
+        {"prompt": "Kurā pilsētā Kevins nejauši nonāk filmas “Viens pats mājās” otrajā daļā?", "answer": "Ņujorkā"},
+        {"prompt": "Kā sauc abus zagļus pirmajā filmā “Viens pats mājās”?", "answer": "Harijs un Mārvs"},
+        {"prompt": "Kā sauc Grinča suni?", "answer": "Makss"},
+        {"prompt": "Kā sauc skopo galveno varoni Čārlza Dikensa stāstā “Ziemassvētku dziesma” (A Christmas Carol), pēc kura uzņemtas vairākas filmas?", "answer": "Ebenezers Skrūdžs (Ebenezer Scrooge)."}
     ]
 }
