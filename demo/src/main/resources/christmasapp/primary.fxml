@@ -31,7 +31,7 @@
                         styleClass="subtitle" wrapText="true" maxWidth="460"/>
             </VBox>
             <Region HBox.hgrow="ALWAYS"/>
-            <ImageView fitWidth="300" preserveRatio="true" smooth="true">
+            <ImageView fitWidth="350" preserveRatio="true" smooth="true">
                   <Image url="@present.png"/>
             </ImageView>
             </HBox>

@@ -42,6 +42,7 @@ public class App extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         Font.loadFont(App.class.getResourceAsStream("fonts/Nunito-Regular.ttf"), 14);
+        Font.loadFont(App.class.getResourceAsStream("fonts/Nunito-Bold.ttf"), 14);
         Font.loadFont(App.class.getResourceAsStream("fonts/Fraunces_72pt-Bold.ttf"), 14);
         shell = new BorderPane();
         shell.getStyleClass().add("app-shell");

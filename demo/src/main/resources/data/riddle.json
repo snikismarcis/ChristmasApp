@@ -4,7 +4,7 @@
     "items": [
         {"prompt": "Kas iet pa sniegu, bet pēdas neatstāj?", "answer": "Ēna."},
         {"prompt": "Kā sauc sniegavīru jūlijā?", "answer": "Peļķe."},
-        {"prompt": "Kas Ziemassvētkos slēpjas maskā un gaida, kad detektīs to atmaskos?", "answer": "Dāvana."},
+        {"prompt": "Kas Ziemassvētkos slēpjas maskā un gaida, kad detektīvs to atmaskos?", "answer": "Dāvana."},
         {"prompt": "Palīdzēšu tev tikt no kalna lejā, ja tu man palīdzēsi tikt augšā. Kas es esmu?", "answer": "Ragaviņas."}
     ]
 }

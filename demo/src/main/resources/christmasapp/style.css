@@ -1,4 +1,4 @@
-.root { -fx-font-family: "Nunito"; }
+.root { -fx-font-family: "Nunito";}
 .app-shell { -fx-background-color: #fdf6e8; }
 
 .window-stripe {
@@ -38,7 +38,7 @@
 
 .play-btn { -fx-padding: 14 18; -fx-background-radius: 12; -fx-cursor: hand; }
 .play-btn:hover { -fx-opacity: 0.9; }
-.play-text, .play-arrow { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: white; }
+.play-text, .play-arrow { -fx-font-size: 15px; -fx-font-family: "Nunito"; -fx-font-weight: bold; -fx-text-fill: white; }
 
 .card-pink   .play-btn { -fx-background-color: #a8283c; }
 .card-green  .play-btn { -fx-background-color: #22573f; }

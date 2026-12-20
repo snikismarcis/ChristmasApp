@@ -2,7 +2,6 @@ package christmasapp;
 
 import java.io.IOException;
 import java.io.UncheckedIOException;
-import java.util.ArrayList;
 import java.util.List;
 
 import christmasapp.data.CategoryRepository;
