@@ -20,7 +20,6 @@ import java.util.Map;
 
 import christmasapp.model.Category;
 import christmasapp.model.Item;
-import christmasapp.util.WordScrambler;
 
 /**
  * JavaFX App
@@ -38,8 +37,8 @@ public class App extends Application {
             return new ArrayDeque<>(shuffled);
         });
         Item item = deck.poll();
-        if ("Sajaukts vārds".equals(category.category())){
-            return new Item(WordScrambler.scramble(item.prompt()), item.prompt());
+        if (item != null && "Sajaukts vārds".equals(category.category())){
+            return new Item(item.prompt().toUpperCase(), item.answer());
         }
         return deck.poll();
     }
