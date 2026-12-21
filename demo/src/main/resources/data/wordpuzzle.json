@@ -2,16 +2,16 @@
     "category": "Sajaukts vārds",
     "description": "Salavecim maisā sakratijās vārda burti, palīdzi atrast, ko bērni bija prasījuši Ziemassvētkos!",
     "items": [
-        {"prompt": "dmrsszeut", "answer": "Dzestrums"},
-        {"prompt": "nesplgaāri", "answer": "Sniegpārsla"},
-        {"prompt": "altskāe", "answer": "Lāsteka"},
-        {"prompt": "eoajckdira", "answer": "Dekorācija"},
-        {"prompt": "eetigl", "answer": "Eglīte"},
-        {"prompt": "kusmauts", "answer": "Aukstums"},
-        {"prompt": "eaclsasvi", "answer": "Salavecis"},
-        {"prompt": "sbkzekisue", "answer": "Zeķubikses"},
-        {"prompt": "iavnrskst", "answer": "Karstvīns"},
-        {"prompt": "kasjus", "answer": "Skujas"},
-        {"prompt": "kiazba", "answer": "Zābaki"}
+        {"prompt": "Dzestrums"},
+        {"prompt": "Sniegpārsla"},
+        {"prompt": "Lāsteka"},
+        {"prompt": "Dekorācija"},
+        {"prompt": "Eglīte"},
+        {"prompt": "Aukstums"},
+        {"prompt": "Salavecis"},
+        {"prompt": "Zeķubikses"},
+        {"prompt": "Karstvīns"},
+        {"prompt": "Skujas"},
+        {"prompt": "Zābaki"}
     ]
 }
