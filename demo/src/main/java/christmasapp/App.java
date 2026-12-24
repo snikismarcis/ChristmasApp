@@ -2,10 +2,12 @@ package christmasapp;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
+import javafx.scene.Group;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.Region;
+import javafx.scene.layout.StackPane;
 import javafx.scene.text.Font;
 import javafx.stage.Stage;
 
@@ -26,6 +28,9 @@ import christmasapp.model.Item;
  */
 public class App extends Application {
 
+    private static final double DESIGN_W = 1918;
+    private static final double DESIGN_H = 1219;
+
     private static Scene scene;
     private static BorderPane shell;
     private static final Map<String, Deque<Item>> decks = new HashMap<>();
@@ -37,10 +42,10 @@ public class App extends Application {
             return new ArrayDeque<>(shuffled);
         });
         Item item = deck.poll();
-        if (item != null && "Sajaukts vārds".equals(category.category())){
+        if (item != null && "Sajaukts vārds".equals(category.category())) {
             return new Item(item.prompt().toUpperCase(), item.answer());
         }
-        return deck.poll();
+        return item;
     }
 
     @Override
@@ -48,21 +53,42 @@ public class App extends Application {
         Font.loadFont(App.class.getResourceAsStream("fonts/Nunito-Regular.ttf"), 14);
         Font.loadFont(App.class.getResourceAsStream("fonts/Nunito-Bold.ttf"), 14);
         Font.loadFont(App.class.getResourceAsStream("fonts/Fraunces_72pt-Bold.ttf"), 14);
+
         shell = new BorderPane();
         shell.getStyleClass().add("app-shell");
+
         Region stripe = new Region();
         stripe.getStyleClass().add("window-stripe");
         shell.setTop(stripe);
-        scene = new Scene(shell, 1918, 1227);
-        stage.setScene(scene);
-        stage.setResizable(false);
+
+        scene = new Scene(shell, 1280, 800);
         scene.getStylesheets().add(App.class.getResource("style.css").toExternalForm());
+
+        stage.setScene(scene);
+        stage.setMaximized(true);
         setRoot("primary");
         stage.show();
     }
 
+    private static Parent scaled(Parent content) {
+        if (content instanceof Region r) {
+            r.setMinSize(DESIGN_W, DESIGN_H);
+            r.setPrefSize(DESIGN_W, DESIGN_H);
+            r.setMaxSize(DESIGN_W, DESIGN_H);
+        }
+        Group group = new Group(content);
+        StackPane holder = new StackPane(group);
+        holder.setMinSize(0, 0); // lets the holder shrink with the window
+        holder.layoutBoundsProperty().addListener((obs, old, b) -> {
+            double s = Math.min(b.getWidth() / DESIGN_W, b.getHeight() / DESIGN_H);
+            content.setScaleX(s);
+            content.setScaleY(s);
+        });
+        return holder;
+    }
+
     static void setRoot(String fxml) throws IOException {
-        shell.setCenter(loadFXML(fxml));
+        shell.setCenter(scaled(loadFXML(fxml)));
     }
 
     private static Parent loadFXML(String fxml) throws IOException {
@@ -75,7 +101,7 @@ public class App extends Application {
         Parent root = loader.load();
         SecondaryController controller = loader.getController();
         controller.setCategory(category);
-        shell.setCenter(root);
+        shell.setCenter(scaled(root));
     }
 
     public static void main(String[] args) {
