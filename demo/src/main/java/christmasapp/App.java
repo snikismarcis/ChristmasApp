@@ -28,8 +28,8 @@ import christmasapp.model.Item;
  */
 public class App extends Application {
 
-    private static final double DESIGN_W = 1918;
-    private static final double DESIGN_H = 1219;
+    private static final double DESIGN_W = 1200;
+    private static final double ZOOM = 0.8;
 
     private static Scene scene;
     private static BorderPane shell;
@@ -70,22 +70,24 @@ public class App extends Application {
         stage.show();
     }
 
-    private static Parent scaled(Parent content) {
+private static Parent scaled(Parent content) {
+    Group group = new Group(content);
+    StackPane holder = new StackPane(group);
+    holder.setMinSize(0, 0);
+    holder.layoutBoundsProperty().addListener((obs, old, b) -> {
+        double s = b.getWidth() / DESIGN_W * ZOOM;
+        content.setScaleX(s);
+        content.setScaleY(s);
         if (content instanceof Region r) {
-            r.setMinSize(DESIGN_W, DESIGN_H);
-            r.setPrefSize(DESIGN_W, DESIGN_H);
-            r.setMaxSize(DESIGN_W, DESIGN_H);
+            double w = b.getWidth() / s;
+            double h = b.getHeight() / s;
+            r.setMinSize(w, h);
+            r.setPrefSize(w, h);
+            r.setMaxSize(w, h);
         }
-        Group group = new Group(content);
-        StackPane holder = new StackPane(group);
-        holder.setMinSize(0, 0); // lets the holder shrink with the window
-        holder.layoutBoundsProperty().addListener((obs, old, b) -> {
-            double s = Math.min(b.getWidth() / DESIGN_W, b.getHeight() / DESIGN_H);
-            content.setScaleX(s);
-            content.setScaleY(s);
-        });
-        return holder;
-    }
+    });
+    return holder;
+}
 
     static void setRoot(String fxml) throws IOException {
         shell.setCenter(scaled(loadFXML(fxml)));
